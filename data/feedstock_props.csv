@@ -1,0 +1,7 @@
+feedstock,cost_rp_per_kg,density,viscosity,cetane,sulfur_ppm,cloud_point_c,water_pct,acid_value
+CPO,9500,890,24.0,48,5,12,0.15,0.4
+PKO,13500,870,5.5,52,3,8,0.1,0.2
+Minyak Jelantah (UCO),8000,885,8.5,50,10,5,0.2,0.35
+Minyak Jarak,11000,880,6.2,51,2,3,0.08,0.15
+Minyak Kedelai,12500,878,5.2,56,2,1,0.05,0.1
+Lemak Sapi (Tallow),10500,875,8.8,58,8,15,0.05,0.12
